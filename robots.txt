@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://active-school-travel.github.io/sitemap.xml
